@@ -1,0 +1,458 @@
+[
+  {
+    "x_percent": 63.2,
+    "y_percent": 13.0,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 2
+  },
+  {
+    "x_percent": 53.9,
+    "y_percent": 16.1,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 3
+  },
+  {
+    "x_percent": 63.3,
+    "y_percent": 16.1,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 4
+  },
+  {
+    "x_percent": 72.8,
+    "y_percent": 18.3,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 5
+  },
+  {
+    "x_percent": 65.7,
+    "y_percent": 18.9,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 6
+  },
+  {
+    "x_percent": 79.3,
+    "y_percent": 19.6,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 7
+  },
+  {
+    "x_percent": 65.3,
+    "y_percent": 22.8,
+    "label": "1瓶+2桶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 8
+  },
+  {
+    "x_percent": 76.2,
+    "y_percent": 22.8,
+    "label": "1瓶+1桶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 9
+  },
+  {
+    "x_percent": 67.1,
+    "y_percent": 26.6,
+    "label": "1瓶+2桶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 10
+  },
+  {
+    "x_percent": 76.1,
+    "y_percent": 27.2,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 11
+  },
+  {
+    "x_percent": 85.1,
+    "y_percent": 28.3,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 12
+  },
+  {
+    "x_percent": 84.6,
+    "y_percent": 30.6,
+    "label": "1瓶+1桶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 13
+  },
+  {
+    "x_percent": 44.7,
+    "y_percent": 31.0,
+    "label": "1瓶+2桶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 14
+  },
+  {
+    "x_percent": 74.9,
+    "y_percent": 31.1,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 15
+  },
+  {
+    "x_percent": 55.0,
+    "y_percent": 32.8,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 16
+  },
+  {
+    "x_percent": 81.5,
+    "y_percent": 35.1,
+    "label": "2桶 椅顶",
+    "type": "桶",
+    "color": "#a78bfa",
+    "index": 17
+  },
+  {
+    "x_percent": 36.4,
+    "y_percent": 35.6,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 18
+  },
+  {
+    "x_percent": 46.2,
+    "y_percent": 36.1,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 19
+  },
+  {
+    "x_percent": 70.6,
+    "y_percent": 36.1,
+    "label": "1桌 柜顶",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 20
+  },
+  {
+    "x_percent": 63.5,
+    "y_percent": 37.3,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 21
+  },
+  {
+    "x_percent": 42.6,
+    "y_percent": 39.4,
+    "label": "2鱼 房顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 22
+  },
+  {
+    "x_percent": 70.3,
+    "y_percent": 39.6,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 23
+  },
+  {
+    "x_percent": 26.9,
+    "y_percent": 40.6,
+    "label": "2鱼 房顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 24
+  },
+  {
+    "x_percent": 52.4,
+    "y_percent": 40.7,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 25
+  },
+  {
+    "x_percent": 79.8,
+    "y_percent": 41.7,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 26
+  },
+  {
+    "x_percent": 22.4,
+    "y_percent": 42.8,
+    "label": "2鱼 房顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 27
+  },
+  {
+    "x_percent": 31.7,
+    "y_percent": 42.8,
+    "label": "1桌",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 28
+  },
+  {
+    "x_percent": 85.0,
+    "y_percent": 42.8,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 29
+  },
+  {
+    "x_percent": 65.4,
+    "y_percent": 45.6,
+    "label": "2鱼",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 30
+  },
+  {
+    "x_percent": 81.3,
+    "y_percent": 46.1,
+    "label": "2瓶 柜顶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 31
+  },
+  {
+    "x_percent": 86.9,
+    "y_percent": 46.7,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 32
+  },
+  {
+    "x_percent": 28.4,
+    "y_percent": 46.9,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 33
+  },
+  {
+    "x_percent": 39.8,
+    "y_percent": 48.2,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 34
+  },
+  {
+    "x_percent": 65.6,
+    "y_percent": 48.7,
+    "label": "1桌 柜顶",
+    "type": "桌",
+    "color": "#f59e0b",
+    "index": 35
+  },
+  {
+    "x_percent": 70.9,
+    "y_percent": 49.4,
+    "label": "2鱼 楼顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 36
+  },
+  {
+    "x_percent": 53.2,
+    "y_percent": 49.5,
+    "label": "2鱼 楼顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 37
+  },
+  {
+    "x_percent": 26.7,
+    "y_percent": 50.5,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 38
+  },
+  {
+    "x_percent": 34.0,
+    "y_percent": 51.7,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 39
+  },
+  {
+    "x_percent": 72.6,
+    "y_percent": 51.7,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 40
+  },
+  {
+    "x_percent": 84.0,
+    "y_percent": 51.7,
+    "label": "2鱼 房顶",
+    "type": "鱼",
+    "color": "#ef4444",
+    "index": 41
+  },
+  {
+    "x_percent": 28.0,
+    "y_percent": 52.8,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 42
+  },
+  {
+    "x_percent": 43.6,
+    "y_percent": 52.8,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 43
+  },
+  {
+    "x_percent": 67.1,
+    "y_percent": 53.9,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 44
+  },
+  {
+    "x_percent": 35.0,
+    "y_percent": 54.7,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 45
+  },
+  {
+    "x_percent": 53.6,
+    "y_percent": 55.0,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 46
+  },
+  {
+    "x_percent": 41.7,
+    "y_percent": 56.2,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 47
+  },
+  {
+    "x_percent": 49.7,
+    "y_percent": 57.2,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 48
+  },
+  {
+    "x_percent": 36.5,
+    "y_percent": 59.4,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 49
+  },
+  {
+    "x_percent": 45.7,
+    "y_percent": 59.4,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 50
+  },
+  {
+    "x_percent": 50.6,
+    "y_percent": 60.8,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 51
+  },
+  {
+    "x_percent": 23.3,
+    "y_percent": 63.9,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 52
+  },
+  {
+    "x_percent": 42.3,
+    "y_percent": 64.2,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 53
+  },
+  {
+    "x_percent": 35.8,
+    "y_percent": 68.2,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 54
+  },
+  {
+    "x_percent": 37.4,
+    "y_percent": 70.6,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 55
+  },
+  {
+    "x_percent": 26.0,
+    "y_percent": 72.8,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 56
+  },
+  {
+    "x_percent": 39.4,
+    "y_percent": 75.2,
+    "label": "2瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 57
+  },
+  {
+    "x_percent": 27.4,
+    "y_percent": 77.1,
+    "label": "1瓶",
+    "type": "瓶",
+    "color": "#3b82f6",
+    "index": 58
+  }
+]

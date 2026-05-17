@@ -1,0 +1,21 @@
+{
+    "hotkey": "right ctrl",
+    "wakeword": "小赫",
+    "language": "zh",
+    "whisper_model": "base",
+    "tts_voice": "zh-CN-XiaoxiaoNeural",
+    "tts_rate": "+0%",
+    "sample_rate": 16000,
+    "channels": 1,
+    "chunk_size": 1024,
+    "silence_threshold": 500,
+    "silence_duration": 1.5,
+    "hermes_api_url": "http://localhost:5173/api",
+    "tts_voices": {
+        "XiaoxiaoNeural": "晓晓 (女声，温柔)",
+        "YunxiNeural": "云希 (男声，年轻)",
+        "YunjianNeural": "云健 (男声，成熟)",
+        "XiaoyiNeural": "晓伊 (女声，活泼)",
+        "YunyangNeural": "云扬 (男声，专业)"
+    }
+}

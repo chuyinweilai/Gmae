@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Large generated files (keep source assets)
+frame/public/assets/map-base.png
+frame/public/assets/map-base-hq.png
+
+# Intermediate processing files
+assets/img/crops/
+assets/img/crops2/
+assets/img/crops3/
+assets/img/enhanced/
+assets/img/yellow_iso/
+assets/img/sections/
+assets/img/annotated_*.png
+
+# Python scripts (processing tools, not core)
+*.pyc
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite cache
+.vite/
+
+# Logs
+*.log
